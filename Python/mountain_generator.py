@@ -27,13 +27,21 @@ def loops():
             continue
 
 def restart():
+    loops()
     while True:
-        loops()
-        restart= input("Do you wish to continue?True/False")
+        restart= input("Do you wish to continue?True/False: ")
         if restart=="True":
-            continue
+            loops()
 
-        else:
+        elif restart=="False":
             print("Thanks for using this bro!")
             break
+
+        else:
+            print("True or False only!")
+            True 
+
+
+
+
 restart()
